@@ -1,0 +1,40 @@
+  {
+	"schemaVersion": 1,
+	"id": "sweet-dreams",
+	"version": "${version}",
+	"name": "Sweet Dreams",
+	"description": "An in-development mod adding botanically themed weapons, blocks, and more!",
+	"authors": [
+		"ThatOneGalVal"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "ARR",
+	"icon": "assets/sweet-dreams/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"valeska.sweetdreams.SweetDreams"
+		],
+      "client": [
+        "valeska.sweetdreams.SweetDreamsClient"
+      ],
+		"fabric-datagen": [
+          "valeska.sweetdreams.SweetDreamsDataGenerator"
+		]
+	},
+	"mixins": [
+		"sweet-dreams.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+    "suggests": {
+      "masks-n-glory": "*"
+    }
+}
